@@ -16,9 +16,10 @@ export function getRecruiterTopics(resumeUrl: string): ProfileTopic[] {
     {
       command: "skills", label: "Skill experience", aliases: ["experience", "languages", "stack"],
       items: [
-        { title: "Rust", meta: "Professional use", points: [
+        { title: "Rust", meta: "Professional and open-source engineering", points: [
           "TAPPP: event and insight processing workers.",
           "Swift: high-volume shipment processing paths feeding ML models.",
+          "Open source: GPU rendering with Slint and FemtoVG, asynchronous image previews, Win32 APIs and an Objective-C bridge to macOS AppKit.",
         ] },
         { title: "C++", meta: "Core systems-programming skill / ongoing study", detail: "Systems programming, concurrent processing and performance investigation. Selected C++ is also part of the ongoing Linux and storage study programme." },
         { title: "C", meta: "Core systems-programming skill / ongoing study", detail: "Systems programming and performance investigation, with ongoing independent study in Linux systems programming, storage and low-latency data paths." },
@@ -91,8 +92,12 @@ export function getRecruiterTopics(resumeUrl: string): ProfileTopic[] {
       items: [
         {
           title: "WallRelay",
-          meta: "Rust / Slint · Native desktop app · Beta",
-          detail: "Built a multi-monitor wallpaper manager that saves display layouts and plays photo and video slideshows independently on each screen. Unconfirmed layout changes roll back after 15 seconds. Regression tests cover GPU and software rendering with 8K images on simulated displays.",
+          meta: "Rust · GPU rendering · Native OS integration · Beta",
+          detail: "Built a multi-monitor wallpaper manager with Slint’s FemtoVG renderer and automatic software fallback.",
+          points: [
+            "Managed displays via Win32 and macOS Core Graphics with a 15-second rollback.",
+            "Tested both renderers with twelve 8K images on simulated Windows displays.",
+          ],
           links: [
             { label: "Source and screenshots", href: "https://github.com/Prem-Tomar/wall-relay", newTab: true },
             { label: "Verification report", href: "https://github.com/Prem-Tomar/wall-relay/blob/main/docs/verification.md", newTab: true },

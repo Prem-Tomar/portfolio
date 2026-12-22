@@ -102,7 +102,13 @@ come from each default-branch README, except the Swift notebook:
 
 - [WallRelay](https://github.com/Prem-Tomar/wall-relay/blob/main/README.md) and
   [desktop verification](https://github.com/Prem-Tomar/wall-relay/blob/main/docs/verification.md).
-  The simulated desktop tests used 8K source images, not physical 8K displays.
+  The [Rust startup path](https://github.com/Prem-Tomar/wall-relay/blob/main/src/main.rs)
+  selects FemtoVG and retries with software rendering. See the
+  [Win32 integration](https://github.com/Prem-Tomar/wall-relay/tree/main/src/win),
+  [Rust bridge](https://github.com/Prem-Tomar/wall-relay/blob/main/src/mac.rs) and
+  [Objective-C integration](https://github.com/Prem-Tomar/wall-relay/blob/main/macos/platform.m).
+  The renderer tests used twelve 8K source images on simulated Windows displays,
+  not physical 8K displays. Native macOS verification is pending.
 - [paykit-money](https://github.com/Prem-Tomar/paykit-money/blob/main/README.md)
 - [paykit-domain](https://github.com/Prem-Tomar/paykit-domain/blob/main/README.md)
 - [payment-api](https://github.com/Prem-Tomar/payment-api/blob/main/README.md)
