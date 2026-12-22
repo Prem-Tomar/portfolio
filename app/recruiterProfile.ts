@@ -89,6 +89,15 @@ export function getRecruiterTopics(resumeUrl: string): ProfileTopic[] {
     {
       command: "github", label: "Open Source", aliases: ["repos", "repositories", "code", "opensource", "open-source"],
       items: [
+        {
+          title: "WallRelay",
+          meta: "Rust / Slint · Native desktop app · Beta",
+          detail: "Built a multi-monitor wallpaper manager that saves display layouts and plays photo and video slideshows independently on each screen. Unconfirmed layout changes roll back after 15 seconds. Regression tests cover GPU and software rendering with 8K images on simulated displays.",
+          links: [
+            { label: "Source and screenshots", href: "https://github.com/Prem-Tomar/wall-relay", newTab: true },
+            { label: "Verification report", href: "https://github.com/Prem-Tomar/wall-relay/blob/main/docs/verification.md", newTab: true },
+          ],
+        },
         { title: "Paykit Money", meta: "Rust · Library · Active development", detail: "Exact money and currency primitives using signed i128 minor units, checked arithmetic, explicit rounding, optional Serde support and payment-fee quotes.", links: [{ label: "Source and README", href: "https://github.com/Prem-Tomar/paykit-money", newTab: true }] },
         { title: "Paykit Domain", meta: "Rust · Domain library", detail: "Payment lifecycle types and checked authorization, capture, cancellation and void transitions, with amount, currency and payment-method policies.", links: [{ label: "Source and README", href: "https://github.com/Prem-Tomar/paykit-domain", newTab: true }] },
         { title: "Payment API", meta: "Go / Gin · Service foundation in progress", detail: "Paykit API boundary with lifecycle handling, health/readiness routes, request IDs, access logging, JSON helpers, body-size controls and runtime configuration.", links: [{ label: "Source and README", href: "https://github.com/Prem-Tomar/payment-api", newTab: true }] },

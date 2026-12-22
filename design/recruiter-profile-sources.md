@@ -100,6 +100,9 @@ do not reuse paper benchmarks as personal results.
 Public repository links were verified using GitHub's repository search. Summaries
 come from each default-branch README, except the Swift notebook:
 
+- [WallRelay](https://github.com/Prem-Tomar/wall-relay/blob/main/README.md) and
+  [desktop verification](https://github.com/Prem-Tomar/wall-relay/blob/main/docs/verification.md).
+  The simulated desktop tests used 8K source images, not physical 8K displays.
 - [paykit-money](https://github.com/Prem-Tomar/paykit-money/blob/main/README.md)
 - [paykit-domain](https://github.com/Prem-Tomar/paykit-domain/blob/main/README.md)
 - [payment-api](https://github.com/Prem-Tomar/payment-api/blob/main/README.md)
@@ -110,7 +113,7 @@ come from each default-branch README, except the Swift notebook:
 - [fieldops-mastery](https://github.com/Prem-Tomar/fieldops-mastery/blob/master/README.md)
 
 The repository topic is labelled "Open Source" at the user's request. The
-portfolio repository is omitted from that list; eight public project repositories
+portfolio repository is omitted from that list; nine public project repositories
 remain.
 Display project names with readable words and consistent capitalization; preserve
 repository URL slugs and support searching those original identifiers.
